@@ -1,6 +1,28 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-12-04",
   "apps": [
+    {
+      "id": "minare",
+      "name": "Minare Yolu",
+      "package": "com.flicklabs.minareyolu",
+      "icon": "icons/minare.png",
+      "color": "#0F7A63",
+      "play": "https://play.google.com/store/apps/details?id=com.flicklabs.minareyolu",
+      "privacy": "minare/privacy/",
+      "tagline": {
+        "en": "Your daily religious companion.",
+        "tr": "Günlük dini rehberin.",
+        "de": "Dein täglicher religiöser Begleiter.",
+        "es": "Tu guía religiosa diaria.",
+        "fr": "Votre guide religieux au quotidien.",
+        "it": "La tua guida religiosa quotidiana.",
+        "ja": "毎日の信仰のおともに。",
+        "ko": "매일의 신앙 동반자.",
+        "nl": "Je dagelijkse religieuze metgezel.",
+        "pt": "Seu guia religioso diário.",
+        "ar": "رفيقك الديني اليومي."
+      }
+    },
     {
       "id": "okayeat",
       "name": "OkayEat",
@@ -65,28 +87,6 @@
         "nl": "Combineer edelstenen die opbloeien tot kristallen bloemen.",
         "pt": "Combine gemas que desabrocham em flores de cristal.",
         "ar": "طابِق الأحجار الكريمة لتتفتّح أزهارًا من الكريستال."
-      }
-    },
-    {
-      "id": "minare",
-      "name": "Minare Yolu",
-      "package": "com.flicklabs.minareyolu",
-      "icon": "icons/minare.png",
-      "color": "#0F7A63",
-      "play": "",
-      "privacy": "minare/privacy/",
-      "tagline": {
-        "en": "Your daily religious companion.",
-        "tr": "Günlük dini rehberin.",
-        "de": "Dein täglicher religiöser Begleiter.",
-        "es": "Tu guía religiosa diaria.",
-        "fr": "Votre guide religieux au quotidien.",
-        "it": "La tua guida religiosa quotidiana.",
-        "ja": "毎日の信仰のおともに。",
-        "ko": "매일의 신앙 동반자.",
-        "nl": "Je dagelijkse religieuze metgezel.",
-        "pt": "Seu guia religioso diário.",
-        "ar": "رفيقك الديني اليومي."
       }
     }
   ]
