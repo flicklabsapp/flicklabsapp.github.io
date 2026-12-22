@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-22",
   "apps": [
     {
       "id": "minare",
@@ -87,6 +87,28 @@
         "nl": "Combineer edelstenen die opbloeien tot kristallen bloemen.",
         "pt": "Combine gemas que desabrocham em flores de cristal.",
         "ar": "طابِق الأحجار الكريمة لتتفتّح أزهارًا من الكريستال."
+      }
+    },
+    {
+      "id": "nationsrush",
+      "name": "Nations Rush",
+      "package": "com.flicklabs.nationsrush",
+      "icon": "icons/nationsrush.png",
+      "color": "#0D2A5C",
+      "play": "",
+      "privacy": "nationsrush/privacy/",
+      "tagline": {
+        "en": "Send your armies and conquer the world map.",
+        "tr": "Ordularını gönder, dünya haritasını fethet.",
+        "de": "Schicke deine Armeen los und erobere die Weltkarte.",
+        "es": "Envía tus ejércitos y conquista el mapa del mundo.",
+        "fr": "Envoyez vos armées et conquérez la carte du monde.",
+        "it": "Invia i tuoi eserciti e conquista la mappa del mondo.",
+        "ja": "軍隊を送り出して、世界地図を征服しよう。",
+        "ko": "군대를 보내 세계 지도를 정복하세요.",
+        "nl": "Stuur je legers en verover de wereldkaart.",
+        "pt": "Envie seus exércitos e conquiste o mapa-múndi.",
+        "ar": "أرسل جيوشك واغزُ خريطة العالم."
       }
     }
   ]
